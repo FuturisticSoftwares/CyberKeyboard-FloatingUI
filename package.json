@@ -1,0 +1,12 @@
+{
+  "name": "@futuristicsoftwares/cyberkeyboard-floating-ui",
+  "version": "1.0.0",
+  "description": "Standalone Mechanical Gaming RGB Floating Touch Keyboard HUD for CyberDeckOS, TerminalDeck & Web Apps",
+  "main": "src/cyberkeyboard.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FuturisticSoftwares/CyberKeyboard-FloatingUI.git"
+  },
+  "author": "FuturisticSoftwares (Team White Hat / PinoyUnknown)",
+  "license": "MIT"
+}

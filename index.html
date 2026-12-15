@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'self';" />
+  <title>CyberKeyboard // Mechanical RGB Floating UI v1.0</title>
+  <link rel="stylesheet" href="src/cyberkeyboard.css" />
+</head>
+<body class="ck-page">
+  <header class="ck-header">
+    <span class="ck-brand">CYBERKEYBOARD // MECHANICAL RGB FLOATING UI v1.0</span>
+    <div class="ck-controls">
+      <label class="ck-label" for="ck-rgb-select">RGB THEME</label>
+      <select id="ck-rgb-select" class="ck-select">
+        <option value="rainbow">Rainbow Wave</option>
+        <option value="cryo">Cryo Cyan</option>
+        <option value="emerald">Emerald Matrix</option>
+        <option value="crimson">Crimson Pulse</option>
+        <option value="ultraviolet">Ultraviolet</option>
+      </select>
+      <button id="ck-sfx-btn" type="button" class="ck-btn is-on">SFX: ON</button>
+      <button id="ck-dock-btn" type="button" class="ck-btn">CENTER</button>
+    </div>
+  </header>
+
+  <main class="ck-stage">
+    <textarea id="ck-target" class="ck-target" rows="5" placeholder="Click keys below or type on your physical keyboard to see live RGB mechanical switch animations..."></textarea>
+    <section id="ck-deck" class="ck-deck rgb-rainbow" aria-label="CyberKeyboard Floating RGB Mechanical Deck">
+      <div id="ck-drag-bar" class="ck-drag-bar">
+        <span>CYBERKEYBOARD // DRAG OR RESIZE // TARGET ACTIVE</span>
+        <span id="ck-status" class="ck-status">READY // RAINBOW WAVE</span>
+      </div>
+      <div id="ck-rows" class="ck-rows"></div>
+    </section>
+  </main>
+
+  <script src="src/cyberkeyboard.js" defer></script>
+</body>
+</html>
